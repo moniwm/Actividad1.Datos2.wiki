@@ -4,5 +4,21 @@ Como se puede observar en la imagen anterior, el archivo .travis.yml contiene in
 
 A continuación se muestran imágenes que demuestran el correcto funcionamiento de la integración.
 
+![](https://github.com/moniwm/Actividad1.Datos2/blob/master/images/Travis.png)
 
+![](https://github.com/moniwm/Actividad1.Datos2/blob/master/images/Heroku.png)
+
+![](https://github.com/moniwm/Actividad1.Datos2/blob/master/images/Sonar%20Cloud.png)
+
+En la siguiente imagen se puede observar como se realizó un GET request utilizando el link de deploy de Heroku.
+
+![](https://github.com/moniwm/Actividad1.Datos2/blob/master/images/Postman%20GET-v1.png)
+
+En la siguiente imagen se puede observar como seguidamente se realizó un POST request utilizando el link de deploy de Heroku.
+
+![](https://github.com/moniwm/Actividad1.Datos2/blob/master/images/Postman%20POST.png)
+
+Por último, la siguiente imagen muestra un GET request para comprobar que se realizó correctamente el POST
+
+![](https://github.com/moniwm/Actividad1.Datos2/blob/master/images/Postman%20GET%20-v2.png)
 
